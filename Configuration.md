@@ -4,22 +4,24 @@ Show the widget coniguration
 
 **`URL`** : `{account}.nanorep.co/widget/scripts/cnf.json`
 
-**Query Parameters** : 
+**`Query Parameters`** : 
 ```
 kb={knowledgeBase}
 isFloat=true
 context={contextName:contextValue,contextName:contextValue..} in base64
 ```
 
-**Method** : `GET`
+**`Method`** : `GET`
 
-**Session required** : None
+**`Session required`** : None
+
+**`Sample URL`**: https://nanorep.nanorep.co/widget/scripts/cnf.json?Referer=app/com.nanorep.NanoDemoApp/iOS/14/app&kb=English&isFloat=true
 
 ## Success Responses
 
-**Code** : `200 OK`
+**`Code`** : `200 OK`
 
-**Content** : In this example, the user can see the configuration o:
+**`Content`** : In this example, the user can see the configuration o:
 
 ```json
 {
