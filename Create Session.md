@@ -1,5 +1,5 @@
 
-Starts a new conversation for keep this session alive you must use keepAlive process [KeepAlive](/Keep-Alive) 
+Starts a new conversation for keep this session alive you must use keepAlive process [KeepAlive](Keep-Alive) 
 
 **`URL`** : `{account}.nanorep.co/api/widget/v1/hello.js`
 
@@ -21,7 +21,7 @@ context={contextName:contextValue,contextName:contextValue..}
 
 **`Code`** : 200 OK
 
-**`Content`** : In this example, the user can see the configuration o:
+**`Content`** : In this example, the user can see the session id and store it for other apis :
 
 ```json
 {
