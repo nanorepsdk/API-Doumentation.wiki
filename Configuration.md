@@ -2,7 +2,7 @@
 
 Show the widget coniguration
 
-**URL** : `{account}.nanorep.co/widget/scripts/cnf.json`
+**`URL`** : `{account}.nanorep.co/widget/scripts/cnf.json`
 
 **Query Parameters** : 
 ```
