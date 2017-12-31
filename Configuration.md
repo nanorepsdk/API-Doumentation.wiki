@@ -1,6 +1,5 @@
-# Configuration Request
 
-Show the widget coniguration
+Shows the widget coniguration
 
 **`URL`** : `{account}.nanorep.co/widget/scripts/cnf.json`
 
