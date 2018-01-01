@@ -1,5 +1,5 @@
 
-Starts a new conversation for keep this session alive you must use keepAlive process [KeepAlive](Keep-Alive) 
+Starts a new conversation for keep this session alive you must use [KeepAlive](Keep-Alive)  process 
 
 **`URL`** : `{account}.nanorep.co/api/widget/v1/hello.js`
 

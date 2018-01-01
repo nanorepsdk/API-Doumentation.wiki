@@ -11,7 +11,7 @@ sid={sessionId}
 
 **`Session required`** : YES
 
-**`Sample URL`**: https://nanorep.nanorep.co/api/widget/v1/keepalive.js?Referer=app/com.nanorep.NanoDemoApp/iOS/14/app&sid={[sessionId](Create-Session)}
+**`Sample URL`**: https://nanorep.nanorep.co/api/widget/v1/keepalive.js?Referer=app/com.nanorep.NanoDemoApp/iOS/14/app&sid= {[sessionId](Create-Session)}
 
 ## Success Responses
 

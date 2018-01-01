@@ -7,7 +7,7 @@ Shows the widget coniguration
 ```
 kb={knowledgeBase}
 isFloat=true
-context={contextName:contextValue,contextName:contextValue..} in base64
+context={contextName:contextValue,contextName:contextValue..}
 ```
 
 **`Method`** : `GET`
