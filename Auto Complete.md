@@ -13,7 +13,7 @@ stemming=true
 
 **`Session required`** : YES
 
-**`Sample URL`**: https://nanorep.nanorep.co/api/kb/v1/autoComplete?text=H&stemming=true&sid={[sessionId](Create-Session)}
+**`Sample URL`**: https://nanorep.nanorep.co/api/kb/v1/autoComplete?text=H&stemming=true&sid= {[sessionId](Create-Session)}
 
 ## Success Responses
 
