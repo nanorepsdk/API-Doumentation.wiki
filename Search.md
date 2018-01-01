@@ -12,7 +12,7 @@ text={some text}
 
 **`Session required`** : YES
 
-**`Sample URL`**: https://nanorep.nanorep.co/api/widget/v1/q.js?text=how do i get help&sid={[sessionId](Create-Session)}
+**`Sample URL`**: https://nanorep.nanorep.co/api/widget/v1/q.js?text=how%20do%20i%20get%20help&sid={[sessionId](Create-Session)}
 
 ## Success Responses
 
