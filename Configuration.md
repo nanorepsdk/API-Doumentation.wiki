@@ -1,5 +1,5 @@
 
-Shows the widget coniguration
+Holds the widget configuration, such as fonts, background color of the ui elements and dynamic text for UI elements
 
 **`URL`** : `{account}.nanorep.co/widget/scripts/cnf.json`
 
@@ -20,7 +20,7 @@ context={contextName:contextValue,contextName:contextValue..}
 
 **`Code`** : `200 OK`
 
-**`Content`** : In this example, the user can see the configuration o:
+**`Content`** : In this example, the user can see the configuration in json format:
 
 ```json
 {

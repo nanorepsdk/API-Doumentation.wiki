@@ -1,5 +1,7 @@
 
-Starts a new conversation for keep this session alive you must use [KeepAlive](Keep-Alive)  process 
+Starts a new conversation. 
+To keep this session alive use [KeepAlive](Keep-Alive)  process.
+This api returns a session id which must be included in follow up api calls for a specific session. 
 
 **`URL`** : `{account}.nanorep.co/api/widget/v1/hello.js`
 
@@ -21,7 +23,7 @@ context={contextName:contextValue,contextName:contextValue..}
 
 **`Code`** : 200 OK
 
-**`Content`** : In this example, the user can see the session id and store it for other apis :
+**`Content`** : In this example, the user recieves the session id and should store it for consequtive api calls. **The keep alive frequency should be set according to the value of timeout key.** 
 
 ```json
 {

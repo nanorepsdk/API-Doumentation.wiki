@@ -1,4 +1,5 @@
-Search an article
+Return search results based on a text.
+The text could originate from user query or suggestion selected from the auto complete.
 
 **`URL`** : `{account}.nanorep.co/api/widget/v1/q.js`
 
@@ -18,7 +19,7 @@ text={some text}
 
 **`Code`** : 200 OK
 
-**`Content`** : In this example, the user can see the search results and should parse it accordingly.
+**`Content`** : The search response contains articles that have scored above the NLP algorithm threshold. 
 ```json
 {
     "requestId": "",

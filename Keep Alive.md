@@ -1,4 +1,4 @@
-Extends the life of a session
+Extends the life of a session. Should be triggered based on the frequency time out returned in the create session api response.
 
 **`URL`** : `{account}.nanorep.co/api/widget/v1/keepAlive.js`
 

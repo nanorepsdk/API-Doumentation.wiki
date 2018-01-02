@@ -1,4 +1,8 @@
-Auto complete for text
+##Optionl step
+
+`Alternerivley send the user query after the user submits it.`
+
+If used, returns multiple suggestions based on the query typed by the user. Can be triggered for each charecter that is changed/added/deleted by the user. 
 
 **`URL`** : `{account}.nanorep.co/api/kb/v1/autoComplete`
 
@@ -19,7 +23,7 @@ stemming=true
 
 **`Code`** : 200 OK
 
-**`Content`** : In this example, the user can extend the life of the session id.
+**`Content`** : The response has tags, which can be used to highlight the significant words in the results.
 
 ```json
 {

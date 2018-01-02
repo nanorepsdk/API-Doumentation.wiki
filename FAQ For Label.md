@@ -1,4 +1,4 @@
-Fetches the FAQs for s specific label
+Fetches the FAQs for a specific label and the title as defined under the FAQ tab on the floating widget personalization of the knowledge base.
 
 **`URL`** : `{account}.nanorep.co/api/kb/v1/faq`
 
@@ -21,7 +21,7 @@ labelId={labelID in hex}
 
 **`Code`** : 200 OK
 
-**`Content`** : In this example, the user can see the session id and store it for other apis :
+**`Content`** : The response contains a faq group object in json format.
 
 ```json
 {

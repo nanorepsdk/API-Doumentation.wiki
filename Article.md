@@ -1,4 +1,6 @@
-Extends the life of a session
+Fetch article content by article id.
+The body of the article is in html.
+Additional information such as attachments and channeling maybe returned as well.
 
 **`URL`** : `{account}.nanorep.co/api/faq/v1/answer.js`
 
@@ -19,7 +21,7 @@ account={account name}
 
 **`Code`** : 200 OK
 
-**`Content`** : contains the article paramters for presentation.
+**`Content`** : contains the article paramters for presentation in json.
 
 ```json
 {
